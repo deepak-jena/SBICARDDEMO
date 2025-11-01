@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SBI Card Directory</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- LOGIN PAGE -->
+  <div id="login-page" class="page active">
+    <div class="login-container">
+      <div class="logo-section">
+        <div class="sbi-logo">SBI</div>
+        <h1>SBI CARD</h1>
+        <p class="subtitle">Simply Save · Simply Click · Prime · Elite</p>
+      </div>
+
+      <form id="login-form">
+        <input type="text" id="username" placeholder="Username" required />
+        <input type="password" id="password" placeholder="Password" required />
+        <button type="submit">Login</button>
+        <p class="hint">ID: <b>800728185</b> | Password: <b>professordj</b></p>
+        <p id="error-msg"></p>
+      </form>
+
+      <div class="card-display">
+        <img src="https://www.sbicard.com/sbi-card-en/assets/media/images/personal/credit-cards/network-card-images/SimplySave_349x218-px-Front.png" alt="Simply Save Card" />
+        <img src="https://www.sbicard.com/sbi-card-en/assets/media/images/personal/credit-cards/value-savings/card-faces/simplyclick-card-face.png" alt="Simply Click Card" />
+        <img src="https://www.sbicard.com/sbi-card-en/assets/media/images/personal/credit-cards/rewards/m-sbi-prime.jpg" alt="SBI Prime Card" />
+        <img src="https://www.sbicard.com/sbi-card-en/assets/media/images/personal/credit-cards/network-card-images/Elite_349x218-px-Front.png" alt="SBI Elite Card" />
+      </div>
+    </div>
+  </div>
+
+  <!-- DASHBOARD PAGE -->
+  <div id="dashboard-page" class="page">
+    <header>
+      <div class="header-left">
+        <div class="sbi-logo small">SBI</div>
+        <h2>SBI CARD DIRECTORY</h2>
+      </div>
+      <button id="logout">Logout</button>
+    </header>
+
+    <main>
+      <section class="profile-section">
+        <div class="profile-card">
+          <img src="https://via.placeholder.com/150?text=Soubhagya" />
+          <h3>ASM - Soubhagya Ranjan Roy</h3>
+          <p>📞 +91-9000000001</p>
+        </div>
+        <div class="profile-card">
+          <img src="https://via.placeholder.com/150?text=Santosh" />
+          <h3>UM - Santosh Kumar Sahu</h3>
+          <p>📞 +91-9000000002</p>
+        </div>
+        <div class="profile-card">
+          <img src="https://via.placeholder.com/150?text=Mahendra" />
+          <h3>Trainer - Mahendra</h3>
+          <p>📞 +91-9000000003</p>
+        </div>
+      </section>
+
+      <section class="menu-section">
+        <button class="menu-btn">BRM</button>
+        <button class="menu-btn">BRE</button>
+        <button class="menu-btn">DIP</button>
+        <button class="menu-btn">ASM</button>
+        <button class="menu-btn">UM</button>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
